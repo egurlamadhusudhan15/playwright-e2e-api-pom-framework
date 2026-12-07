@@ -1,0 +1,10 @@
+{
+  "validSearch": {
+    "keyword": "Blue Top",
+    "expectedTitle": "Blue Top"
+  },
+  "categorySearch": {
+    "keyword": "Tshirt",
+    "minExpectedResults": 1
+  }
+}
