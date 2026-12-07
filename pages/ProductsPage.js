@@ -12,6 +12,7 @@ class ProductsPage extends BasePage {
     this.searchButton = page.locator('#submit_search');
     this.productCards = page.locator('.features_items .product-image-wrapper');
     this.productTitles = page.locator('.features_items .productinfo p');
+    this.cartModal = page.locator('#cartModal');
     this.continueShoppingButton = page.getByRole('button', { name: 'Continue Shopping' });
     this.viewCartModalLink = page.locator('#cartModal a[href="/view_cart"]');
   }
@@ -29,6 +30,7 @@ class ProductsPage extends BasePage {
     const card = this.productCards.nth(index);
     await card.scrollIntoViewIfNeeded();
     await card.locator('.productinfo a.add-to-cart').click();
+    await this.cartModal.waitFor({ state: 'visible' });
   }
 
   async continueShopping() {

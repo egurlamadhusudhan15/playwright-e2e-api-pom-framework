@@ -1,0 +1,6 @@
+[
+  { "keyword": "Top", "expectNonEmpty": true },
+  { "keyword": "Jeans", "expectNonEmpty": true },
+  { "keyword": "Tshirt", "expectNonEmpty": true },
+  { "keyword": "NonExistentProductXYZ999", "expectNonEmpty": false }
+]

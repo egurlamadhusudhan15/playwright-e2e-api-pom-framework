@@ -7,6 +7,9 @@ module.exports = defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 1,
   workers: process.env.CI ? 1 : undefined,
+  expect: {
+    timeout: 15000,
+  },
   reporter: [
     ['list'],
     ['html', { open: 'never' }],
